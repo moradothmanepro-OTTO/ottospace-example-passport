@@ -7,11 +7,11 @@ Minimal Express + Passport.js example using `passport-openidconnect` against **O
 ## Quick start
 
 ```bash
-git clone https://github.com/ottospace/ottospace-example-passport.git
+git clone https://github.com/moradothmanepro-OTTO/ottospace-example-passport.git
 cd ottospace-example-passport
 npm install
 
-# Register a client at https://auth.ottospace.co/dashboard/oauth-clients
+# Register a client at https://id.ottospace.co/dashboard/oidc-clients
 # Redirect URI: http://localhost:3000/auth/callback
 
 cp .env.example .env
